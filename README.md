@@ -26,7 +26,7 @@ Then open http://localhost:8000. All links are relative, so the site works at th
 - **Analytics:** add the Cloudflare Web Analytics snippet (a new site token) to the `<head>` of every page, as on recorda.io.
 - **Waitlist:** create the Buttondown account, turn on double opt-in, leave tracking off, and replace `PLACEHOLDER` in both form `action` URLs with the Buttondown username.
 - **Privacy page:** fill the [bracketed] items and remove the draft banner once Chad approves.
-- **Pages on a private repo** needs a paid GitHub plan; otherwise make the repo public before turning on Pages (Settings → Pages → Deploy from a branch → `main` / root).
+- **GitHub Pages:** after this merges, turn it on under Settings → Pages → Deploy from a branch → `main` / root.
 
 ## Rules
 
