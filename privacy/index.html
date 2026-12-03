@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arkmila privacy policy</title>
+<meta name="description" content="How Arkmila and its website handle your information. Your activity history stays in your own iCloud.">
+<link rel="icon" href="../assets/brand/arkmila-favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<!-- PLACEHOLDER: Cloudflare Web Analytics snippet (new site token) goes here, as on recorda.io. -->
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header band">
+  <a class="wordmark" href="../"><picture><source srcset="../assets/brand/arkmila-lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/brand/arkmila-lockup.svg" alt="Arkmila" width="174" height="34"></picture></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../#privacy">Privacy</a>
+    <a href="../#faq">FAQ</a>
+    <a class="nav-cta" href="../#waitlist">Join the waitlist</a>
+  </nav>
+</header>
+
+<main id="main" class="reading band">
+<h1>Arkmila privacy policy</h1>
+<p class="draft-banner"><b>Draft for founder and lawyer review. Not legal advice.</b> Items in <span class="todo">[square brackets]</span> still need a decision.</p>
+<p>Effective date: <span class="todo">[date]</span></p>
+<p>Arkmila is an iPhone and iPad app (which also runs on Apple silicon Macs) made by Nutshoo LLC, a small software company in Austin, Texas ("Nutshoo", "we"). This policy covers the Arkmila app and the <span class="todo">[Arkmila domain]</span> website.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>Your activity history is stored on your devices and in your own iCloud account, not on our servers. We can't see it. Apple Health data stays in Apple Health, and Strava details are fetched when you need them.</li>
+  <li>To connect Strava and Garmin, we run one small service that handles sign-in and passes on "new activity" notices. It never stores your activities.</li>
+  <li>We don't sell your data, show ads, or track you across other apps and websites. Your Apple Health data is never used for advertising or marketing.</li>
+  <li>You can disconnect any source and delete everything at any time.</li>
+</ul>
+
+<h2>1. Your activities</h2>
+<p>Arkmila brings together your activities from the sources you connect: Strava, Garmin Connect and Apple Health. For each activity it can show you the type, start time, duration, distance, route (GPS locations over time), elevation, heart rate, pace, speed, cadence, power, calories and other measurements the source provides, and a link back to the source.</p>
+<p>The app merges records of the same outing from different sources into one. This happens on your device.</p>
+<p>Arkmila keeps one record per outing in your activity history: its date and time, type, source, and a link back to each source's copy, <span class="todo">[plus summary figures such as distance and duration]</span>. For activities from Garmin, it also keeps the original file Garmin provides (the FIT file, including your route and sensor readings). This history is saved on your device and synced between your devices through Apple's iCloud, in the private iCloud storage of your Apple Account, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Nutshoo can't read, change, recover or delete it. If iCloud is turned off, it stays on your device only.</p>
+<p>Details from Apple Health and Strava are not copied into your history. Arkmila reads them from Apple Health or fetches them from Strava when you open an activity or a map, and uses them to show it to you.</p>
+<p>Strava's terms limit how long apps may keep Strava data. Activity details fetched from Strava are kept on your device for no more than seven days, then removed; the record keeps only the Strava activity ID and a link to view it on Strava. Most activities on Strava were first recorded on a watch or bike computer, so when the same activity also comes from Garmin or Apple Health, Arkmila uses that copy instead.</p>
+
+<h2>2. Apple Health</h2>
+<p>If you allow it, Arkmila reads these types from Apple Health: <span class="todo">[workouts, workout routes, distance, heart rate, active energy: list exactly what the app requests]</span>. <span class="todo">[If the app writes to Health: It writes [types] only when you ask it to.]</span> You choose which types to share in the Health app, and you can change this at any time in Settings, then Health, then Data Access and Devices.</p>
+<p>Health data stays in Apple Health. Arkmila reads it when you open an activity or a map, and uses it only to show you your own activity history. It is never used for advertising, marketing or data mining, never sold, and never shared with Strava, Garmin or anyone else. It never passes through our sign-in and notification service.</p>
+
+<h2>3. Strava and Garmin</h2>
+<p>When you connect Strava or Garmin, you sign in on their own page and choose what to share. Arkmila then receives your activities from them. Your use of those services is governed by their own terms and privacy policies: <a href="https://www.strava.com/legal/privacy">Strava's privacy policy</a> and <a href="https://www.garmin.com/privacy/connect">Garmin's privacy policy</a>.</p>
+<p>Your Strava data is shown only to you. Strava may collect information about how the app uses its service. Arkmila does not send your data to Strava or Garmin, except the requests needed to fetch your activities.</p>
+<p>We don't use data from these services for credit, insurance, employment or similar decisions, or to train artificial intelligence models.</p>
+
+<h2>4. Our sign-in and notification service</h2>
+<p>Strava and Garmin require a server to finish signing in and to announce new activities. We run a small service for this on <span class="todo">[Cloudflare Workers]</span>. It:</p>
+<ul>
+  <li>briefly handles the sign-in codes and access tokens from Strava and Garmin and passes them to your device, which stores them in its Keychain. <span class="todo">[If the service keeps refresh tokens, say so here, for how long, and how to revoke.]</span></li>
+  <li>receives Garmin's notice that you have a new activity and passes it to your device <span class="todo">[as a push notification through Apple]</span>. <span class="todo">[If Garmin's notice contains activity data, describe it here and how quickly it is discarded.]</span></li>
+  <li>keeps only what it needs to route those notices: your Garmin user ID and a push token for your device. These are deleted when you disconnect Garmin or delete your data.</li>
+</ul>
+<p>It does not store your activities, routes or health data. Like any web service, our hosting provider processes technical data such as IP addresses to deliver it, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. We <span class="todo">[keep no request logs / keep request logs for no more than [7] days]</span>.</p>
+
+<h2>5. Location</h2>
+<p>Activity routes contain the GPS locations where you exercised, as recorded by your watch, phone or source service. Arkmila uses them to draw your maps and coverage. <span class="todo">[If the app ever asks for current location, say what for.]</span> Maps are drawn with Apple Maps; <span class="todo">[if any map search or tiles from another provider, name it]</span>.</p>
+
+<h2>6. Analytics, crash reports and advertising</h2>
+<p>Arkmila contains no advertising, tracking, or third-party analytics. If you have chosen in iOS Settings to share analytics with app developers, Apple may give us anonymized crash reports and usage statistics, which we use only to fix bugs.</p>
+
+<h2>7. The website</h2>
+<p>The site is hosted on GitHub Pages. Like any host, GitHub may process technical data such as your IP address to deliver the site, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. We use Cloudflare Web Analytics, which doesn't use cookies, to count visits and page views. Because we don't track you across sites, we treat all visitors the same whether or not their browser sends a Do Not Track signal.</p>
+<p>If you join the waitlist, we keep your email address with our email provider, Buttondown (<a href="https://buttondown.com/legal/privacy">Buttondown's privacy policy</a>), only to tell you when Arkmila launches, and delete it on request or <span class="todo">[after launch]</span>.</p>
+
+<h2>8. Contacting us</h2>
+<p>If you email support@nutshoo.com, we receive your address and message and use them only to answer you. We delete them on request.</p>
+
+<h2>9. Sharing</h2>
+<p>We don't sell or rent personal information. We share it only with the service providers named here (Apple, <span class="todo">[Cloudflare]</span>, GitHub and Buttondown), when the law requires it, or as part of a sale of the business, in which case this policy continues to apply. These providers are expected to protect it at least as well as we do.</p>
+
+<h2>10. Disconnecting and deleting your data</h2>
+<ul>
+  <li><b>Disconnect a source:</b> in <span class="todo">[Settings, then Sources]</span>, tap Disconnect. The app stops fetching from it, removes its sign-in tokens, and <span class="todo">[deletes that source's data / offers to delete that source's data]</span>. You can also revoke access from Strava's or Garmin's own settings; the app treats that the same way. Activities you delete on Strava are removed from Arkmila within 48 hours, and all of your Strava data is deleted within 30 days of disconnecting Strava, or sooner.</li>
+  <li><b>Delete one activity:</b> open it and delete it.</li>
+  <li><b>Delete everything:</b> in <span class="todo">[Settings, then Delete all data]</span>. With iCloud on, this also removes your data from iCloud and your other devices. You can also manage Arkmila's data in your iCloud storage settings.</li>
+  <li><b>Our service:</b> disconnecting or deleting removes your Garmin user ID and push token from our sign-in and notification service.</li>
+</ul>
+<p>Arkmila has no accounts of its own, so there is no account to delete. Deleting data in Arkmila does not delete it from Strava, Garmin or Apple Health.</p>
+
+<h2>11. Subscriptions</h2>
+<p><span class="todo">[If paid:]</span> Purchases are handled by Apple through the App Store. We never see your payment details; Apple tells us only what we need to provide what you bought, such as whether a subscription is active.</p>
+
+<h2>12. Children</h2>
+<p>Arkmila is not directed at children under 13, and we don't knowingly collect their information. <span class="todo">[To confirm: age threshold given health data and EU/UK users.]</span></p>
+
+<h2>13. Security</h2>
+<p>Your activities are protected by Apple's iCloud security, including encryption. Sign-in tokens are kept in your device's Keychain. Our service uses encrypted connections only. No method of storage or transmission is completely secure.</p>
+
+<h2>14. Your rights</h2>
+<p><span class="todo">[To add: rights for EU/UK (GDPR), California and US state health-data laws such as Washington's My Health My Data Act, as applicable.]</span> Because your activities are in your own iCloud, you can see, export and delete them yourself at any time. For anything our service holds, email support@nutshoo.com.</p>
+
+<h2>15. Changes and contact</h2>
+<p>We'll post any changes on this page at <span class="todo">[Arkmila domain]</span>/privacy with a new effective date, before they take effect. Questions: Nutshoo LLC, Austin, Texas, support@nutshoo.com.</p>
+</main>
+
+<footer class="site-footer band">
+  <span class="wordmark"><picture><source srcset="../assets/brand/arkmila-lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/brand/arkmila-lockup.svg" alt="Arkmila" width="174" height="34"></picture></span>
+  <p>Email <a href="mailto:support@nutshoo.com">support@nutshoo.com</a> · <a href="./">Privacy policy</a></p>
+  <p class="fine">© 2026 Nutshoo, LLC. Strava and Garmin are trademarks of their owners. Arkmila isn't affiliated with or endorsed by them.</p>
+</footer>
+</body>
+</html>
