@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Arkmila coming soon</title>
+<meta name="description" content="Arkmila brings your workouts from Apple Health, Strava and Garmin into one lifetime record, stored privately in your own iCloud. Coming to iPhone and iPad.">
+<link rel="preload" href="assets/fonts/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/brand/arkmila-favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<!-- PLACEHOLDER: og:/twitter: tags with absolute URLs once the domain is chosen. -->
+<!-- PLACEHOLDER: Cloudflare Web Analytics snippet (new site token) goes here, as on recorda.io. -->
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<p class="proto-note">Prototype. Arkmila is the working name. Logo, colours and type come from the Arkmila design system.</p>
+
+<header class="site-header band">
+  <a class="wordmark" href="#top"><picture><source srcset="assets/brand/arkmila-lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/brand/arkmila-lockup.svg" alt="Arkmila" width="174" height="34"></picture></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#features">Features</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#faq">FAQ</a>
+    <a class="nav-cta" href="#waitlist">Join the waitlist</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section id="top" class="hero band">
+  <div class="hero-text">
+    <h1>All your workouts in one place. Yours.</h1>
+    <p class="lead">Arkmila brings your activities from Apple Health, Strava and Garmin into one lifetime record, stored privately in your own iCloud, not on our servers.</p>
+    <form class="signup" data-signup action="https://buttondown.com/api/emails/embed-subscribe/PLACEHOLDER" method="post">
+      <label for="email-hero" class="visually-hidden">Email address</label>
+      <input id="email-hero" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+      <button type="submit" class="button">Join the waitlist</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="fine">Coming to iPhone and iPad. One email when it's ready to try, nothing else.</p>
+  </div>
+  <div class="hero-pic">
+    <div class="phone phone-map" aria-hidden="true">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="screen-title">Lifetime map</div>
+      <div class="chips"><span class="chip on">All</span><span class="chip">Run</span><span class="chip">Ride</span><span class="chip">Walk</span><span class="chip">Hike</span></div>
+      <svg class="map" data-map viewBox="0 0 300 420" preserveAspectRatio="xMidYMid slice"></svg>
+      <div class="map-foot"><b>2,814 outings</b><span>2011 – today</span></div>
+    </div>
+    <p class="concept-label">Concept design. The app is in development.</p>
+  </div>
+</section>
+
+<section class="scattered band">
+  <div class="scattered-text">
+    <h2>Your history is in pieces</h2>
+    <p>Runs on your watch, rides on Garmin, walks in Apple Health. Each app holds part of your story and none of them holds all of it. When a sync tool stops working, the gaps quietly grow.</p>
+  </div>
+  <ol class="merge" aria-label="Three sources merge into one record">
+    <li><span class="src">Apple Health</span><span>Workout, heart rate, route</span></li>
+    <li><span class="src">Strava</span><span>Activity, streams, your title and notes</span></li>
+    <li><span class="src">Garmin Connect</span><span>The original FIT file</span></li>
+    <li class="merged"><span class="src">Arkmila</span><span>One outing, with links back to each</span></li>
+  </ol>
+</section>
+
+<section id="features" class="features band">
+  <h2>What it does</h2>
+
+  <div class="feature">
+    <div class="feature-text">
+      <h3>One record per outing</h3>
+      <p>When the same run arrives from your watch, Strava and Apple Health, Arkmila merges it into a single record and links back to each original, so you can still open it where it came from.</p>
+      <p>It keeps the original file from Garmin, and every activity keeps the exact type its service gave it, grouped into Run, Walk, Hike and Ride for everyday views.</p>
+    </div>
+    <div class="phone phone-detail" aria-hidden="true">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="screen-title">Morning run</div>
+      <p class="screen-sub">Saturday 14 November · Trail run</p>
+      <svg class="mini-route" data-route viewBox="0 0 260 120"></svg>
+      <dl class="stats"><div><dt>Distance</dt><dd>10.2 km</dd></div><div><dt>Time</dt><dd>52:18</dd></div><div><dt>Climb</dt><dd>184 m</dd></div></dl>
+      <p class="list-head">Merged from 3 sources</p>
+      <ul class="sources"><li><b>Garmin Connect</b><span>FIT file</span></li><li><b>Strava</b><span>Open ›</span></li><li><b>Apple Health</b><span>Workout</span></li></ul>
+    </div>
+  </div>
+
+  <div class="feature feature-rev">
+    <div class="feature-text">
+      <h3>Every route on one map</h3>
+      <p>See everywhere you've ever run, ridden or walked. Filter by year or by sport, then tap any line to open that outing.</p>
+    </div>
+    <div class="phone phone-map phone-small" aria-hidden="true">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="screen-title">2024 · Ride</div>
+      <svg class="map" data-map data-seed="7" viewBox="0 0 300 420" preserveAspectRatio="xMidYMid slice"></svg>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="feature-text">
+      <h3>This year against every other</h3>
+      <p>Running totals for each year on one chart, so you can see at a glance whether you're ahead of last year, and by how much.</p>
+      <p>Find any outing by place, date or type, across every service at once.</p>
+    </div>
+    <div class="phone phone-chart" aria-hidden="true">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="screen-title">Year over year</div>
+      <p class="screen-sub">Run · cumulative distance</p>
+      <svg class="yoy" data-yoy viewBox="0 0 260 220"></svg>
+      <p class="yoy-note"><b>+86 km</b> ahead of 2025 on this date</p>
+    </div>
+  </div>
+
+  <div class="feature-row">
+    <div>
+      <h3>Export whenever you like</h3>
+      <p>Take your outings with you as standard GPX or FIT files. Your history shouldn't be locked in any app, including this one.</p>
+    </div>
+    <div>
+      <h3>iPhone, iPad and Mac</h3>
+      <p>Designed for iPhone and iPad from day one, and runs on Apple silicon Macs too. iCloud keeps them all in step.</p>
+    </div>
+    <div>
+      <h3>On the list for later</h3>
+      <p>Street coverage by sport, the new ground each outing added, and the first and last time you passed any spot. Not in the first version.</p>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" class="privacy band">
+  <div class="privacy-head">
+    <h2>Private by design</h2>
+    <p>Your workouts belong to you. Arkmila stores them in the private iCloud database that only your Apple Account can open.</p>
+  </div>
+  <ul class="privacy-list">
+    <li><b>Stored in your iCloud.</b> We don't keep a copy of your activities on any server of ours.</li>
+    <li><b>No account with us.</b> You sign in to Strava and Garmin on their own pages, and you can disconnect at any time.</li>
+    <li><b>No ads, no selling data.</b> Health data is never used for advertising, and nothing is shared with anyone.</li>
+  </ul>
+</section>
+
+<section id="story" class="story band">
+  <h2>Why we're building it</h2>
+  <p>For years a free sync service copied our activities into Dropbox, and we moved them into iCloud by hand. When it stopped working, we decided to build the app we wanted: one that does the whole job automatically and keeps everything somewhere we control. Arkmila is made by Nutshoo, the small team behind <a href="https://recorda.io">Recorda</a>.</p>
+</section>
+
+<section id="faq" class="faq band">
+  <h2>Questions</h2>
+  <details><summary>When can I try it?</summary><p>We're building it now. Join the waitlist and we'll email you when it's ready to try.</p></details>
+  <details><summary>Which services will it connect to?</summary><p>Apple Health, Strava and Garmin Connect. Strava and Garmin each run their own developer programs, and we'll confirm both connections before launch.</p></details>
+  <details><summary>How much will it cost?</summary><p>We haven't decided yet, and we'll say before launch. Exporting your own data will always be free.</p></details>
+  <details><summary>Is it for Android?</summary><p>No. Arkmila stores your data in iCloud, so it's for iPhone, iPad and Mac.</p></details>
+  <details><summary>Is Arkmila part of Strava or Garmin?</summary><p>No. It's an independent app by Nutshoo LLC that connects to them with your permission.</p></details>
+</section>
+
+<section id="waitlist" class="waitlist band">
+  <h2>Be first to try it</h2>
+  <p>Leave your email and we'll write when Arkmila is ready. We'll ask you to confirm, and you can unsubscribe in one click.</p>
+  <form class="signup" data-signup action="https://buttondown.com/api/emails/embed-subscribe/PLACEHOLDER" method="post">
+    <label for="email-foot" class="visually-hidden">Email address</label>
+    <input id="email-foot" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+    <button type="submit" class="button">Join the waitlist</button>
+    <p class="form-status" role="status" aria-live="polite"></p>
+  </form>
+  <p class="fine">The waitlist is handled by Buttondown. See the privacy policy for details.</p>
+</section>
+
+</main>
+
+<footer class="site-footer band">
+  <span class="wordmark"><picture><source srcset="assets/brand/arkmila-lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/brand/arkmila-lockup.svg" alt="Arkmila" width="174" height="34"></picture></span>
+  <p>Email <a href="mailto:support@nutshoo.com">support@nutshoo.com</a> · <a href="privacy/">Privacy policy</a></p>
+  <p class="fine">© 2026 Nutshoo, LLC. Strava and Garmin are trademarks of their owners. Arkmila isn't affiliated with or endorsed by them.</p>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
