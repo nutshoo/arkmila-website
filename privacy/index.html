@@ -31,7 +31,7 @@
 
 <h2>The short version</h2>
 <ul>
-  <li>Your activity history is stored on your devices, in your own iCloud account, and in an Archive folder you choose in your iCloud Drive, not on our servers. We can't see it. Apple Health data stays in Apple Health, and Strava details are fetched when you need them.</li>
+  <li>Your activity history is stored on your devices, in your own iCloud account, and in an Archive folder you choose in your iCloud Drive, not on our servers. We can't see it. Strava details are fetched when you need them and are never saved to your Archive.</li>
   <li>To connect Strava and Garmin, we run one small service that handles sign-in and passes on "new activity" notices. It never stores your activities.</li>
   <li>We don't sell your data, show ads, or track you across other apps and websites. Your Apple Health data is never used for advertising or marketing.</li>
   <li>You can disconnect any source and delete everything at any time.</li>
@@ -40,18 +40,19 @@
 <h2>1. Your activities</h2>
 <p>Arkmila brings together your activities from the sources you connect: Strava, Garmin Connect and Apple Health. For each activity it can show you the type, start time, duration, distance, route (GPS locations over time), elevation, heart rate, pace, speed, cadence, power, calories and other measurements the source provides, and a link back to the source.</p>
 <p>The app merges records of the same outing from different sources into one. This happens on your device.</p>
-<p>Arkmila keeps your activity history in two places, both yours:</p>
+<p>Arkmila keeps your activity history in three places, all on your devices or in your own Apple Account:</p>
 <ul>
-  <li><b>A small catalog</b> of your outings: for each one, its date, type and distance, any edits you make, and a link to each service's copy. It is saved on your device and synced between your devices through Apple's iCloud, in the private iCloud storage of your Apple Account, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
-  <li><b>Your Archive folder</b>, a folder you choose in your own iCloud Drive. Arkmila saves each original activity file from Garmin there as soon as it arrives (a FIT file, including your route and sensor readings), along with any Strava or Apple Health export files you choose to add. Arkmila only uses a folder in iCloud Drive, and it never deletes files from it. You can open, copy, move or delete these files yourself in the Files app.</li>
+  <li><b>The catalog</b>, a small list of your outings: for each one, its date, type and distance, any edits you make, and a link to each service's copy. It is saved on your device and synced between your devices through your private iCloud storage, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+  <li><b>Originals</b>, the original activity files Arkmila receives (such as Garmin FIT files, which include your route and sensor readings). They are kept inside the app on the device that receives them, normally your iPhone. Like other app data, they are included in your device's own backup (iCloud Backup or a computer backup) if you have one turned on.</li>
+  <li><b>Your Archive</b>, a folder you choose in your own iCloud Drive. Arkmila keeps it up to date automatically, adding a copy of each original as it arrives, each Apple Health workout as a GPX route file and a CSV file of its readings (heart rate, power, cadence, speed), and a catalog file listing your outings. Arkmila only uses a folder in iCloud Drive, only ever adds to it, and never deletes from it. You can open, copy, move or delete these files yourself in the Files app. Arkmila asks you to choose an Archive before connecting Garmin; Apple Health and Strava work without one.</li>
 </ul>
-<p>Nutshoo can't read, change, recover or delete either of them. If iCloud is turned off, the catalog stays on your device only, and Arkmila asks you to choose an Archive folder in iCloud Drive before connecting Garmin.</p>
-<p>Everything else is read when you need it, not copied into iCloud: details and routes from your Archive files, from Apple Health, or fetched from Strava. Arkmila keeps a cache of these on your device so maps and reports are quick, and can rebuild it at any time.</p>
-<p>Strava's terms limit how long apps may keep Strava data. Activity details fetched from Strava are kept on your device for no more than seven days, then removed; the record keeps only the Strava activity ID and a link to view it on Strava. Most activities on Strava were first recorded on a watch or bike computer, so when the same activity also comes from Garmin or Apple Health, Arkmila uses that copy instead.</p>
+<p>Nutshoo can't read, change, recover or delete any of these.</p>
+<p>Arkmila also keeps a cache on your device (summaries, map routes, chart data) so maps and reports are quick. It can be rebuilt at any time from your originals, Apple Health and Strava.</p>
+<p>Strava's terms limit how long apps may keep Strava data. Activity details fetched from Strava are kept on your device for no more than seven days, then removed; the record keeps only the Strava activity ID and a link to view it on Strava. Most activities on Strava were first recorded on a watch or bike computer, so when the same activity also comes from Garmin or Apple Health, Arkmila uses that copy instead. Data fetched from Strava is never written to your Archive or Originals. If you download your own data export from Strava and add it to Arkmila, those files are treated like other originals.</p>
 
 <h2>2. Apple Health</h2>
 <p>If you allow it, Arkmila reads these types from Apple Health: <span class="todo">[workouts, workout routes, distance, heart rate, active energy: list exactly what the app requests]</span>. <span class="todo">[If the app writes to Health: It writes [types] only when you ask it to.]</span> You choose which types to share in the Health app, and you can change this at any time in Settings, then Health, then Data Access and Devices.</p>
-<p>Health data stays in Apple Health. Arkmila reads it when you open an activity or a map, and uses it only to show you your own activity history. It is never used for advertising, marketing or data mining, never sold, and never shared with Strava, Garmin or anyone else. It never passes through our sign-in and notification service.</p>
+<p>Health data stays in Apple Health, except that if you have set up an Archive, each completed workout is also saved there as files (see section 1). Arkmila reads it when you open an activity or a map, and uses it only to show you your own activity history. It is never used for advertising, marketing or data mining, never sold, and never shared with Strava, Garmin or anyone else. It never passes through our sign-in and notification service.</p>
 
 <h2>3. Strava and Garmin</h2>
 <p>When you connect Strava or Garmin, you sign in on their own page and choose what to share. Arkmila then receives your activities from them. Your use of those services is governed by their own terms and privacy policies: <a href="https://www.strava.com/legal/privacy">Strava's privacy policy</a> and <a href="https://www.garmin.com/privacy/connect">Garmin's privacy policy</a>.</p>
@@ -87,7 +88,7 @@
 <ul>
   <li><b>Disconnect a source:</b> in <span class="todo">[Settings, then Sources]</span>, tap Disconnect. The app stops fetching from it, removes its sign-in tokens, and <span class="todo">[deletes that source's data / offers to delete that source's data]</span>. Files already in your Archive folder stay there. You can also revoke access from Strava's or Garmin's own settings; the app treats that the same way. Activities you delete on Strava are removed from Arkmila within 48 hours, and all of your Strava data is deleted within 30 days of disconnecting Strava, or sooner.</li>
   <li><b>Delete one activity:</b> open it and delete it.</li>
-  <li><b>Delete everything:</b> in <span class="todo">[Settings, then Delete all data]</span>. With iCloud on, this also removes the catalog from iCloud and your other devices. Files in your Archive folder are yours and are not deleted; remove them in the Files app if you want to. You can also manage Arkmila's data in your iCloud storage settings.</li>
+  <li><b>Delete everything:</b> in <span class="todo">[Settings, then Delete all data]</span>. This removes the catalog, your Originals and the cache. With iCloud on, it also removes the catalog from iCloud and your other devices. Files in your Archive folder are yours and are not deleted; remove them in the Files app if you want to. You can also manage Arkmila's data in your iCloud storage settings.</li>
   <li><b>Our service:</b> disconnecting or deleting removes your Garmin user ID and push token from our sign-in and notification service.</li>
 </ul>
 <p>Arkmila has no accounts of its own, so there is no account to delete. Deleting data in Arkmila does not delete it from Strava, Garmin or Apple Health.</p>
@@ -99,7 +100,7 @@
 <p>Arkmila is not directed at children under 13, and we don't knowingly collect their information. <span class="todo">[To confirm: age threshold given health data and EU/UK users.]</span></p>
 
 <h2>13. Security</h2>
-<p>Your activities are protected by Apple's iCloud security, including encryption. Sign-in tokens are kept in your device's Keychain. Our service uses encrypted connections only. No method of storage or transmission is completely secure.</p>
+<p>Your catalog and Archive are protected by Apple's iCloud security, including encryption, and your Originals by your device's own data protection. Sign-in tokens are kept in your device's Keychain. Our service uses encrypted connections only. No method of storage or transmission is completely secure.</p>
 
 <h2>14. Your rights</h2>
 <p><span class="todo">[To add: rights for EU/UK (GDPR), California and US state health-data laws such as Washington's My Health My Data Act, as applicable.]</span> Because your activities are in your own iCloud, you can see, export and delete them yourself at any time. For anything our service holds, email support@nutshoo.com.</p>
