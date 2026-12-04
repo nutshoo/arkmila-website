@@ -5,7 +5,7 @@ The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that 
 | Path | What it is |
 |---|---|
 | `index.html` | Home page: pitch, concept screens, features, privacy, FAQ and waitlist |
-| `privacy/index.html` | Privacy policy, from the "Arkmila Privacy Policy" draft. Items in [brackets] await decisions and stay visible until they are made |
+| `privacy/index.html` | Privacy policy, from the "Arkmila Privacy Policy" doc |
 | `404.html` | Page GitHub Pages shows for any missing URL |
 | `assets/site.css` | All styles. Colours are the Arkmila design system tokens, in one `:root` block |
 | `assets/site.js` | Draws the concept screens (map, route, year-over-year chart) and handles the waitlist form |
@@ -25,7 +25,6 @@ Then open http://localhost:8000. All links are relative, so the site works at th
 - **Domain:** not registered yet. When it is, add the `CNAME`, set it in Settings → Pages, and add Open Graph and Twitter tags with absolute URLs.
 - **Analytics:** add the Cloudflare Web Analytics snippet (a new site token) to the `<head>` of every page, as on recorda.io.
 - **Waitlist:** create the Buttondown account, turn on double opt-in, leave tracking off, and replace `PLACEHOLDER` in both form `action` URLs with the Buttondown username.
-- **Privacy page:** fill the [bracketed] items and remove the draft banner once Chad approves.
 - **GitHub Pages:** after this merges, turn it on under Settings → Pages → Deploy from a branch → `main` / root.
 
 ## Rules
