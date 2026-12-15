@@ -5,7 +5,7 @@
     form.addEventListener('submit', e => {
       if (!form.action.includes('PLACEHOLDER')) return;
       e.preventDefault();
-      form.querySelector('.form-status').textContent = 'Prototype: the waitlist isn’t connected yet, so nothing was sent.';
+      form.querySelector('.form-status').textContent = 'The waitlist isn’t open yet, so nothing was sent.';
     });
   });
 }

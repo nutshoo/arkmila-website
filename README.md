@@ -7,10 +7,10 @@ The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that 
 | `index.html` | Home page: pitch, app screenshots, features, privacy, FAQ and waitlist |
 | `privacy/index.html` | Privacy policy, from the "Arkmila Privacy Policy" doc |
 | `404.html` | Page GitHub Pages shows for any missing URL |
-| `assets/site.css` | All styles. Colours are the Arkmila design system tokens, in one `:root` block |
+| `assets/site.css` | All styles. Colors are the Arkmila design system tokens, in one `:root` block |
 | `assets/site.js` | Handles the waitlist form |
 | `assets/img/screens/` | App screenshots as WebP (`<screen>-iphone.webp`, `<screen>-ipad.webp`), made from the demo athlete in arkmila-ios (see below) |
-| `assets/fonts/` | Self-hosted Archivo and Inter (variable `.woff2`, OFL licences alongside) |
+| `assets/fonts/` | Self-hosted Archivo and Inter (variable `.woff2`, OFL licenses alongside) |
 | `assets/brand/` | Logo lockups, favicon, app icon and Apple touch icon, copied from the brand files |
 
 ## Preview locally
@@ -41,13 +41,14 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 - **Analytics:** add the Cloudflare Web Analytics snippet (a new site token) to the `<head>` of every page, as on recorda.io.
 - **Waitlist:** create the Buttondown account, turn on double opt-in, leave tracking off, and replace `PLACEHOLDER` in both form `action` URLs with the Buttondown username.
 - **Screenshots:** replace the placeholders in `assets/img/screens/` with the captured ones (above).
-- **App Store:** when the app has its App Store URL, swap the waitlist forms for Apple's official "Download on the App Store" badge (the artwork in recorda-website's `assets/img/badges/`), as on recorda.io, and drop the "Prototype" note.
+- **App Store:** when the app has its App Store URL, swap the waitlist forms for Apple's official "Download on the App Store" badge (the artwork in recorda-website's `assets/img/badges/`), as on recorda.io.
 - **GitHub Pages:** after this merges, turn it on under Settings → Pages → Deploy from a branch → `main` / root.
 
 ## Rules
 
 - No third-party requests other than Cloudflare Web Analytics and the waitlist form's POST to Buttondown. Don't add fonts, embeds or scripts from other hosts.
 - Use relative links (`privacy/`, `../assets/...`), never root-relative (`/privacy/`).
-- Colours, type and logos come from the Arkmila design system; don't add new colours. Brand fills (Daybreak, Deep Lake) take ink text, never white.
+- When you change `assets/site.css` or `assets/site.js`, change the `?v=` date on every page that links them (`index.html`, `privacy/index.html`, `404.html`). GitHub Pages lets browsers cache them for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
+- Colors, type and logos come from the Arkmila design system; don't add new colors. Brand fills (Daybreak, Deep Lake) take ink text, never white.
 - Don't use Strava or Garmin logos or "Compatible with" marks until API approval and their brand guidelines allow it. Name them in plain text only.
 - Don't promise features the Strava or Garmin terms might rule out (sharing, public maps, full-history imports).
