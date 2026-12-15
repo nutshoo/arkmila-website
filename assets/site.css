@@ -59,7 +59,6 @@ main a:not(.button) { color: var(--deep-lake-text); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip-link { position: absolute; left: -999px; }
 .skip-link:focus { left: 16px; top: 16px; background: var(--bg); padding: 8px 12px; z-index: 10; }
-.proto-note { margin: 0; padding: 8px 16px; text-align: center; font-size: 14px; background: var(--surface-alt); color: var(--muted); }
 .fine { font-size: 14px; color: var(--muted); }
 
 /* Header */
