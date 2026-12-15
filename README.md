@@ -4,11 +4,12 @@ The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that 
 
 | Path | What it is |
 |---|---|
-| `index.html` | Home page: pitch, concept screens, features, privacy, FAQ and waitlist |
+| `index.html` | Home page: pitch, app screenshots, features, privacy, FAQ and waitlist |
 | `privacy/index.html` | Privacy policy, from the "Arkmila Privacy Policy" doc |
 | `404.html` | Page GitHub Pages shows for any missing URL |
 | `assets/site.css` | All styles. Colours are the Arkmila design system tokens, in one `:root` block |
-| `assets/site.js` | Draws the concept screens (map, route, year-over-year chart) and handles the waitlist form |
+| `assets/site.js` | Handles the waitlist form |
+| `assets/img/screens/` | App screenshots as WebP (`<screen>-iphone.webp`, `<screen>-ipad.webp`), made from the demo athlete in arkmila-ios (see below) |
 | `assets/fonts/` | Self-hosted Archivo and Inter (variable `.woff2`, OFL licences alongside) |
 | `assets/brand/` | Logo lockups, favicon, app icon and Apple touch icon, copied from the brand files |
 
@@ -20,11 +21,27 @@ python3 -m http.server
 
 Then open http://localhost:8000. All links are relative, so the site works at the domain root and under a sub-path.
 
+## Screenshots
+
+The images in `assets/img/screens/` come from the app, not a design tool. In `nutshoo/arkmila-ios`
+(see `docs/screenshots.md` there), on the Mac:
+
+```bash
+bundle exec fastlane website_screenshots      # captures the app in screenshot mode, with the fictional demo athlete
+scripts/website-images.sh ../arkmila-website  # writes the web-sized WebP files here
+```
+
+Every name the page uses: `map-iphone`, `map-ipad`, `activity-copies-iphone`, `year-over-year-iphone`,
+`street-card-iphone`, `activities-iphone`, `reports-iphone`, `devices-iphone`, `bests-iphone`.
+They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); run both commands again to refresh them.
+
 ## Before it goes live
 
 - **Domain:** not registered yet. When it is, add the `CNAME`, set it in Settings → Pages, and add Open Graph and Twitter tags with absolute URLs.
 - **Analytics:** add the Cloudflare Web Analytics snippet (a new site token) to the `<head>` of every page, as on recorda.io.
 - **Waitlist:** create the Buttondown account, turn on double opt-in, leave tracking off, and replace `PLACEHOLDER` in both form `action` URLs with the Buttondown username.
+- **Screenshots:** replace the placeholders in `assets/img/screens/` with the captured ones (above).
+- **App Store:** when the app has its App Store URL, swap the waitlist forms for Apple's official "Download on the App Store" badge (the artwork in recorda-website's `assets/img/badges/`), as on recorda.io, and drop the "Prototype" note.
 - **GitHub Pages:** after this merges, turn it on under Settings → Pages → Deploy from a branch → `main` / root.
 
 ## Rules
