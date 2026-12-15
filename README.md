@@ -31,9 +31,9 @@ bundle exec fastlane website_screenshots      # captures the app in screenshot m
 scripts/website-images.sh ../arkmila-website  # writes the web-sized WebP files here
 ```
 
-Every name the page uses: `map-iphone`, `map-ipad`, `activity-detail-iphone`, `year-over-year-iphone`,
-`street-coverage-iphone`, `activities-iphone`, `reports-iphone`, `devices-iphone`, `bests-iphone`.
-Until the first capture, the files there are labeled placeholders.
+Every name the page uses: `map-iphone`, `map-ipad`, `activity-copies-iphone`, `year-over-year-iphone`,
+`street-card-iphone`, `activities-iphone`, `reports-iphone`, `devices-iphone`, `bests-iphone`.
+They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); run both commands again to refresh them.
 
 ## Before it goes live
 
