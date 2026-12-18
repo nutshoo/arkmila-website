@@ -6,6 +6,7 @@ The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that 
 |---|---|
 | `index.html` | Home page: pitch, app screenshots, features, privacy, FAQ and waitlist |
 | `privacy/index.html` | Privacy policy, from the "Arkmila Privacy Policy" doc |
+| `support/index.html` | Support: contact, connecting each source, imports, Archive, deleting data. The Support URL for Strava and the App Store |
 | `404.html` | Page GitHub Pages shows for any missing URL |
 | `assets/site.css` | All styles. Colors are the Arkmila design system tokens, in one `:root` block |
 | `assets/site.js` | Handles the waitlist form |
