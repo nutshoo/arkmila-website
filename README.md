@@ -1,6 +1,6 @@
 # arkmila-website
 
-The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that brings your activities from Apple Health, Strava and Garmin into one lifetime record in your own iCloud. It is plain HTML and CSS with no framework and no build step, built to be hosted on GitHub Pages, following the pattern of `nutshoo/recorda-website`.
+The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that brings your activities from Apple Health, Strava and Garmin into one lifetime record in your own iCloud. It is plain HTML and CSS with no framework and no build step, hosted on GitHub Pages at https://arkmila.com (the `CNAME` file), following the pattern of `nutshoo/recorda-website`.
 
 | Path | What it is |
 |---|---|
@@ -20,7 +20,7 @@ The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that 
 python3 -m http.server
 ```
 
-Then open http://localhost:8000. All links are relative, so the site works at the domain root and under a sub-path.
+Then open http://localhost:8000. Links are relative, so the site also works under a sub-path. The one exception is `404.html`, which uses root-relative links because GitHub Pages serves it at any depth.
 
 ## Screenshots
 
@@ -38,17 +38,18 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 
 ## Before it goes live
 
-- **Domain:** not registered yet. When it is, add the `CNAME`, set it in Settings → Pages, and add Open Graph and Twitter tags with absolute URLs.
+- **Domain:** arkmila.com (registered at Hover). The `CNAME` file and the Open Graph tags use it. DNS at Hover: four `A` records and four `AAAA` records on `@` for GitHub Pages, and `www` as a `CNAME` to `nutshoo.github.io`. Then set the custom domain in Settings → Pages and tick Enforce HTTPS once the certificate is issued.
+- **Share image:** Open Graph uses the 180 px app icon for now. Replace it with a 1200×630 card when one is designed, and switch `twitter:card` to `summary_large_image`.
 - **Analytics:** add the Cloudflare Web Analytics snippet (a new site token) to the `<head>` of every page, as on recorda.io.
 - **Waitlist:** create the Buttondown account, turn on double opt-in, leave tracking off, and replace `PLACEHOLDER` in both form `action` URLs with the Buttondown username.
 - **Screenshots:** replace the placeholders in `assets/img/screens/` with the captured ones (above).
 - **App Store:** when the app has its App Store URL, swap the waitlist forms for Apple's official "Download on the App Store" badge (the artwork in recorda-website's `assets/img/badges/`), as on recorda.io.
-- **GitHub Pages:** after this merges, turn it on under Settings → Pages → Deploy from a branch → `main` / root.
 
 ## Rules
 
 - No third-party requests other than Cloudflare Web Analytics and the waitlist form's POST to Buttondown. Don't add fonts, embeds or scripts from other hosts.
-- Use relative links (`privacy/`, `../assets/...`), never root-relative (`/privacy/`).
+- Use relative links (`privacy/`, `../assets/...`), never root-relative (`/privacy/`), except in `404.html`.
+- Every page has a `canonical` and `og:url` with its full `https://arkmila.com/...` address. Add them to any new page.
 - When you change `assets/site.css` or `assets/site.js`, change the `?v=` date on every page that links them (`index.html`, `privacy/index.html`, `404.html`). GitHub Pages lets browsers cache them for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
 - Colors, type and logos come from the Arkmila design system; don't add new colors. Brand fills (Daybreak, Deep Lake) take ink text, never white.
 - Don't use Strava or Garmin logos or "Compatible with" marks until API approval and their brand guidelines allow it. Name them in plain text only.
