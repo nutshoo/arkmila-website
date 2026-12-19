@@ -50,7 +50,7 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 - No third-party requests other than Cloudflare Web Analytics and the waitlist form's POST to Buttondown. Don't add fonts, embeds or scripts from other hosts.
 - Use relative links (`privacy/`, `../assets/...`), never root-relative (`/privacy/`), except in `404.html`.
 - Every page has a `canonical` and `og:url` with its full `https://arkmila.com/...` address. Add them to any new page.
-- When you change `assets/site.css` or `assets/site.js`, change the `?v=` date on every page that links them (`index.html`, `privacy/index.html`, `404.html`). GitHub Pages lets browsers cache them for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
+- When you change `assets/site.css` or `assets/site.js`, change the `?v=` date on every page that links them (`index.html`, `privacy/index.html`, `support/index.html`, `404.html`). GitHub Pages lets browsers cache them for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
 - Colors, type and logos come from the Arkmila design system; don't add new colors. Brand fills (Daybreak, Deep Lake) take ink text, never white.
 - Don't use Strava or Garmin logos or "Compatible with" marks until API approval and their brand guidelines allow it. Name them in plain text only.
 - Don't promise features the Strava or Garmin terms might rule out (sharing, public maps, full-history imports).
