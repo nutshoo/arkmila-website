@@ -145,6 +145,13 @@ main a:not(.button) { color: var(--deep-lake-text); }
 .waitlist > p:first-of-type { color: var(--muted); }
 .site-footer { border-top: 1px solid var(--rule); font-size: 15px; }
 .site-footer p { margin: 8px 0 0; }
+/* "An app by Nutshoo": a quiet sign-off linking to the company site */
+.made-by { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 14px; color: var(--muted); text-decoration: none; }
+.made-by picture { display: contents; }
+.made-by img { height: 22px; width: auto; display: block; opacity: .75; }
+.made-by u { text-underline-offset: 2px; }
+.made-by:hover { color: var(--ink); }
+.made-by:hover img { opacity: 1; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
