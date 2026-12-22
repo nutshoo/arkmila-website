@@ -6,6 +6,7 @@ The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that 
 |---|---|
 | `index.html` | Home page: pitch, app screenshots, features, privacy, FAQ and waitlist |
 | `privacy/index.html` | Privacy policy, from the "Arkmila Privacy Policy" doc |
+| `getting-started/index.html` | Setup guide for beta testers: sources, imports, checking the result. Linked from Support and the home page's import section, not the main menu, until launch |
 | `support/index.html` | Support: contact, connecting each source, imports, Archive, deleting data. The Support URL for Strava and the App Store |
 | `waitlist/check-email/index.html` | Where Buttondown sends people after they submit the waitlist form |
 | `waitlist/confirmed/index.html` | Where Buttondown sends people after they confirm their email |
@@ -35,7 +36,8 @@ scripts/website-images.sh ../arkmila-website  # writes the web-sized WebP files 
 ```
 
 Every name the page uses: `map-iphone`, `map-route-ipad`, `activity-copies-iphone`, `year-over-year-iphone`,
-`street-card-iphone`, `activities-iphone`, `reports-iphone`, `devices-iphone`, `bests-iphone`.
+`street-card-iphone`, `activities-iphone`, `import-iphone`, `reports-iphone`, `devices-iphone`, `bests-iphone`, `eddington-chart-iphone`, and in the guide
+`setup-sources-iphone`, `setup-health-iphone`, `setup-garmin-iphone`. The script writes a few more that no page uses yet.
 They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); run both commands again to refresh them.
 
 ## Before it goes live
@@ -51,7 +53,7 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 - No third-party requests other than Cloudflare Web Analytics and the waitlist form's POST to Buttondown. Don't add fonts, embeds or scripts from other hosts.
 - Use relative links (`privacy/`, `../assets/...`), never root-relative (`/privacy/`), except in `404.html`.
 - Every page has a `canonical` and `og:url` with its full `https://arkmila.com/...` address. Add them to any new page.
-- When you change `assets/site.css`, change the `?v=` date on every page that links it (`index.html`, `privacy/index.html`, `support/index.html`, both `waitlist/` pages, `404.html`). GitHub Pages lets browsers cache it for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
+- When you change `assets/site.css`, change the `?v=` date on every page that links it (`index.html`, `getting-started/index.html`, `privacy/index.html`, `support/index.html`, both `waitlist/` pages, `404.html`). GitHub Pages lets browsers cache it for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
 - Colors, type and logos come from the Arkmila design system; don't add new colors. Brand fills (Daybreak, Deep Lake) take ink text, never white.
 - Don't use Strava or Garmin logos or "Compatible with" marks until API approval and their brand guidelines allow it. Name them in plain text only.
 - Don't promise features the Strava or Garmin terms might rule out (sharing, public maps, pulling full history through their connections). Importing the person's own Garmin or Strava download is fine to describe.
