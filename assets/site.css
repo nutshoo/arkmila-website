@@ -77,8 +77,6 @@ main a:not(.button) { color: var(--deep-lake-text); }
 .signup { display: flex; flex-wrap: wrap; gap: 10px; max-width: 520px; margin: 0 0 10px; }
 .signup input { flex: 1 1 220px; font: inherit; font-size: 16px; min-height: 48px; padding: 0 14px; border: 1.5px solid var(--rule); border-radius: var(--radius-sm); background: var(--bg); color: var(--ink); }
 .signup input:focus-visible { border-color: var(--deep-lake-text); outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--deep-lake) 30%, transparent); }
-.form-status { flex-basis: 100%; margin: 0; font-size: 15px; min-height: 0; }
-.form-status:empty { display: none; }
 
 /* Hero */
 .hero { display: grid; gap: 40px; align-items: center; padding-top: clamp(24px, 4vw, 56px); }

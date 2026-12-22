@@ -9,7 +9,6 @@ The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that 
 | `support/index.html` | Support: contact, connecting each source, imports, Archive, deleting data. The Support URL for Strava and the App Store |
 | `404.html` | Page GitHub Pages shows for any missing URL |
 | `assets/site.css` | All styles. Colors are the Arkmila design system tokens, in one `:root` block |
-| `assets/site.js` | Handles the waitlist form |
 | `assets/img/screens/` | App screenshots as WebP (`<screen>-iphone.webp`, `<screen>-ipad.webp`), made from the demo athlete in arkmila-ios (see below) |
 | `assets/fonts/` | Self-hosted Archivo and Inter (variable `.woff2`, OFL licenses alongside) |
 | `assets/brand/` | Logo lockups, favicon, app icon and Apple touch icon, copied from the brand files |
@@ -41,7 +40,7 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 - **Domain:** arkmila.com (registered at Hover). The `CNAME` file and the Open Graph tags use it. DNS at Hover: four `A` records and four `AAAA` records on `@` for GitHub Pages, and `www` as a `CNAME` to `nutshoo.github.io`. Then set the custom domain in Settings → Pages and tick Enforce HTTPS once the certificate is issued.
 - **Share image:** Open Graph uses the 180 px app icon for now. Replace it with a 1200×630 card when one is designed, and switch `twitter:card` to `summary_large_image`.
 - **Analytics:** add the Cloudflare Web Analytics snippet (a new site token) to the `<head>` of every page, as on recorda.io.
-- **Waitlist:** create the Buttondown account, turn on double opt-in, leave tracking off, and replace `PLACEHOLDER` in both form `action` URLs with the Buttondown username.
+- **Waitlist:** both forms post to the Buttondown newsletter `arkmila`. Keep double opt-in on and open and click tracking off, as the page and the privacy policy promise. Keep it a plain form POST: Buttondown may show a CAPTCHA on its own page.
 - **Screenshots:** replace the placeholders in `assets/img/screens/` with the captured ones (above).
 - **App Store:** when the app has its App Store URL, swap the waitlist forms for Apple's official "Download on the App Store" badge (the artwork in recorda-website's `assets/img/badges/`), as on recorda.io.
 
@@ -50,7 +49,7 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 - No third-party requests other than Cloudflare Web Analytics and the waitlist form's POST to Buttondown. Don't add fonts, embeds or scripts from other hosts.
 - Use relative links (`privacy/`, `../assets/...`), never root-relative (`/privacy/`), except in `404.html`.
 - Every page has a `canonical` and `og:url` with its full `https://arkmila.com/...` address. Add them to any new page.
-- When you change `assets/site.css` or `assets/site.js`, change the `?v=` date on every page that links them (`index.html`, `privacy/index.html`, `support/index.html`, `404.html`). GitHub Pages lets browsers cache them for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
+- When you change `assets/site.css`, change the `?v=` date on every page that links it (`index.html`, `privacy/index.html`, `support/index.html`, `404.html`). GitHub Pages lets browsers cache it for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
 - Colors, type and logos come from the Arkmila design system; don't add new colors. Brand fills (Daybreak, Deep Lake) take ink text, never white.
 - Don't use Strava or Garmin logos or "Compatible with" marks until API approval and their brand guidelines allow it. Name them in plain text only.
 - Don't promise features the Strava or Garmin terms might rule out (sharing, public maps, full-history imports).

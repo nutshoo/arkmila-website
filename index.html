@@ -10,7 +10,7 @@
 <link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="assets/brand/arkmila-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css?v=20261219">
+<link rel="stylesheet" href="assets/site.css?v=20261222">
 <link rel="canonical" href="https://arkmila.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Arkmila">
@@ -41,11 +41,11 @@
   <div class="hero-text">
     <h1>All your workouts in one place. Yours.</h1>
     <p class="lead">Arkmila brings your activities from Apple Health, Strava and Garmin into one lifetime record, stored privately in your own iCloud, not on our servers.</p>
-    <form class="signup" data-signup action="https://buttondown.com/api/emails/embed-subscribe/PLACEHOLDER" method="post">
+    <form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/arkmila" method="post">
       <label for="email-hero" class="visually-hidden">Email address</label>
       <input id="email-hero" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
       <button type="submit" class="button">Join the waitlist</button>
-      <p class="form-status" role="status" aria-live="polite"></p>
+      <input type="hidden" name="embed" value="1">
     </form>
     <p class="fine">Coming to iPhone and iPad. One email when it's ready to try, nothing else.</p>
   </div>
@@ -160,11 +160,11 @@
 <section id="waitlist" class="waitlist band">
   <h2>Be first to try it</h2>
   <p>Leave your email and we'll write when Arkmila is ready. We'll ask you to confirm, and you can unsubscribe in one click.</p>
-  <form class="signup" data-signup action="https://buttondown.com/api/emails/embed-subscribe/PLACEHOLDER" method="post">
+  <form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/arkmila" method="post">
     <label for="email-foot" class="visually-hidden">Email address</label>
     <input id="email-foot" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
     <button type="submit" class="button">Join the waitlist</button>
-    <p class="form-status" role="status" aria-live="polite"></p>
+    <input type="hidden" name="embed" value="1">
   </form>
   <p class="fine">The waitlist is handled by Buttondown. See the privacy policy for details.</p>
 </section>
@@ -178,6 +178,5 @@
   <p class="fine">© 2026 Nutshoo, LLC. Strava and Garmin are trademarks of their owners. Arkmila isn't affiliated with or endorsed by them.</p>
 </footer>
 
-<script src="assets/site.js?v=20261215" defer></script>
 </body>
 </html>
