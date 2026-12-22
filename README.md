@@ -36,7 +36,7 @@ scripts/website-images.sh ../arkmila-website  # writes the web-sized WebP files 
 ```
 
 Every name the page uses: `map-iphone`, `map-route-ipad`, `activity-copies-iphone`, `year-over-year-iphone`,
-`street-card-iphone`, `import-iphone`, `reports-iphone`, `devices-iphone`, `bests-iphone`, `eddington-chart-iphone`, and in the guide
+`street-card-iphone`, `activities-iphone`, `import-iphone`, `reports-iphone`, `devices-iphone`, `bests-iphone`, `eddington-chart-iphone`, and in the guide
 `setup-sources-iphone`, `setup-health-iphone`, `setup-garmin-iphone`. The script writes a few more that no page uses yet.
 They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); run both commands again to refresh them.
 
