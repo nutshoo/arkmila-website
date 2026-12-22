@@ -54,4 +54,6 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 - When you change `assets/site.css`, change the `?v=` date on every page that links it (`index.html`, `privacy/index.html`, `support/index.html`, both `waitlist/` pages, `404.html`). GitHub Pages lets browsers cache it for 10 minutes, so without a new `?v=` a visitor can get the new page with the old styles.
 - Colors, type and logos come from the Arkmila design system; don't add new colors. Brand fills (Daybreak, Deep Lake) take ink text, never white.
 - Don't use Strava or Garmin logos or "Compatible with" marks until API approval and their brand guidelines allow it. Name them in plain text only.
-- Don't promise features the Strava or Garmin terms might rule out (sharing, public maps, full-history imports).
+- Don't promise features the Strava or Garmin terms might rule out (sharing, public maps, pulling full history through their connections). Importing the person's own Garmin or Strava download is fine to describe.
+- Words: an **activity** is one run, ride or workout; the **record** is the lifetime whole; the **Arkmila folder** holds the original files. Use "workout" only for Apple Health's own items. Don't use "outing".
+- Don't say anything will be free, or name a price or paid tier, until pricing is decided.
