@@ -41,7 +41,7 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 ## Before it goes live
 
 - **Domain:** arkmila.com (registered at Hover). The `CNAME` file and the Open Graph tags use it. DNS at Hover: four `A` records and four `AAAA` records on `@` for GitHub Pages, and `www` as a `CNAME` to `nutshoo.github.io`. Then set the custom domain in Settings → Pages and tick Enforce HTTPS once the certificate is issued.
-- **Analytics:** add the Cloudflare Web Analytics snippet (a new site token) to the `<head>` of every page, as on recorda.io.
+- **Analytics:** every page has the Cloudflare Web Analytics snippet for arkmila.com in its `<head>`. Add it to any new page. The token is public; the numbers are in the Cloudflare dashboard under Web Analytics.
 - **Waitlist:** both forms post to the Buttondown newsletter `arkmila`. Keep double opt-in on and open and click tracking off, as the page and the privacy policy promise. Keep it a plain form POST: Buttondown may show a CAPTCHA on its own page. In Buttondown, Settings → Subscribing → Redirects points at `https://arkmila.com/waitlist/check-email/` and `https://arkmila.com/waitlist/confirmed/`, so don't move those pages without changing it there.
 - **Screenshots:** replace the placeholders in `assets/img/screens/` with the captured ones (above).
 - **App Store:** when the app has its App Store URL, swap the waitlist forms for Apple's official "Download on the App Store" badge (the artwork in recorda-website's `assets/img/badges/`), as on recorda.io.
