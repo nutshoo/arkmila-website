@@ -12,6 +12,7 @@ The coming-soon website for Arkmila, an iPhone and iPad app by Nutshoo LLC that 
 | `404.html` | Page GitHub Pages shows for any missing URL |
 | `assets/site.css` | All styles. Colors are the Arkmila design system tokens, in one `:root` block |
 | `assets/img/screens/` | App screenshots as WebP (`<screen>-iphone.webp`, `<screen>-ipad.webp`), made from the demo athlete in arkmila-ios (see below) |
+| `assets/img/share-image.png` | 1200×630 preview shown when someone shares a link (the `og:image` on every page) |
 | `assets/fonts/` | Self-hosted Archivo and Inter (variable `.woff2`, OFL licenses alongside) |
 | `assets/brand/` | Logo lockups, favicon, app icon and Apple touch icon, copied from the brand files |
 
@@ -40,8 +41,7 @@ They show the app's fictional demo athlete (arkmila-ios/docs/screenshots.md); ru
 ## Before it goes live
 
 - **Domain:** arkmila.com (registered at Hover). The `CNAME` file and the Open Graph tags use it. DNS at Hover: four `A` records and four `AAAA` records on `@` for GitHub Pages, and `www` as a `CNAME` to `nutshoo.github.io`. Then set the custom domain in Settings → Pages and tick Enforce HTTPS once the certificate is issued.
-- **Share image:** Open Graph uses the 180 px app icon for now. Replace it with a 1200×630 card when one is designed, and switch `twitter:card` to `summary_large_image`.
-- **Analytics:** add the Cloudflare Web Analytics snippet (a new site token) to the `<head>` of every page, as on recorda.io.
+- **Analytics:** every page has the Cloudflare Web Analytics snippet for arkmila.com in its `<head>`. Add it to any new page. The token is public; the numbers are in the Cloudflare dashboard under Web Analytics.
 - **Waitlist:** both forms post to the Buttondown newsletter `arkmila`. Keep double opt-in on and open and click tracking off, as the page and the privacy policy promise. Keep it a plain form POST: Buttondown may show a CAPTCHA on its own page. In Buttondown, Settings → Subscribing → Redirects points at `https://arkmila.com/waitlist/check-email/` and `https://arkmila.com/waitlist/confirmed/`, so don't move those pages without changing it there.
 - **Screenshots:** replace the placeholders in `assets/img/screens/` with the captured ones (above).
 - **App Store:** when the app has its App Store URL, swap the waitlist forms for Apple's official "Download on the App Store" badge (the artwork in recorda-website's `assets/img/badges/`), as on recorda.io.
