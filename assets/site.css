@@ -127,6 +127,7 @@ main a:not(.button) { color: var(--deep-lake-text); }
 /* Bring your past: three numbered steps */
 .import { background: var(--surface-alt); display: grid; gap: 32px; align-items: center; }
 .import-text > :last-child { margin-bottom: 0; }
+.import-text .steps { margin: 28px 0; }
 .import-text p { color: var(--muted); max-width: 34em; }
 .steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; gap: 22px; }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 16px; }
@@ -179,6 +180,8 @@ main a:not(.button) { color: var(--deep-lake-text); }
 .reading ul, .reading ol { padding-left: 1.4em; }
 .reading h3 { margin-top: 1.3em; }
 .reading h2[id] { scroll-margin-top: 24px; }
+.guide-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 280px)); gap: 28px; margin: 28px 0; }
+@media (max-width: 600px) { .guide-shots { justify-content: center; } }
 .toc ol { columns: 2; column-gap: 32px; }
 @media (max-width: 600px) { .toc ol { columns: 1; } }
 .reading li { margin-bottom: .5em; }
